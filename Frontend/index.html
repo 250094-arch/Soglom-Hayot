@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sog‘lom Hayot | Poliklinika</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <a href="#home" class="logo">
+    <span class="logo-icon">♥</span>
+    <span>Sog‘lom<br>Hayot</span>
+  </a>
+
+  <nav>
+    <a href="#home">Bosh sahifa</a>
+    <a href="#services">Xizmatlar</a>
+    <a href="#doctors">Shifokorlar</a>
+    <a href="#about">Biz haqimizda</a>
+  </nav>
+
+  <div class="header-right">
+    <span class="phone">☎ +998 90 123 45 67</span>
+    <a href="#booking" class="header-btn">▦ Qabulga yozilish</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+
+  <div class="hero-content">
+    <span class="tag">♥ SIZNING SOG‘LIG‘INGIZ BIZ UCHUN MUHIM</span>
+
+    <h1>Sog‘lom hayot sari<br>
+      <span>birgalikda qadam!</span>
+    </h1>
+
+    <p>Zamonaviy tibbiy xizmatlar, tajribali shifokorlar va qulay online navbat tizimi — barchasi bir joyda.</p>
+
+    <div class="hero-buttons">
+      <a href="#booking" class="main-btn">Navbat olish →</a>
+      <a href="#services" class="light-btn">▦ Xizmatlarimiz</a>
+    </div>
+
+    <div class="stats">
+      <div><b>10+</b><small>Mutaxassis</small></div>
+      <div><b>15+</b><small>Tibbiy xizmat</small></div>
+      <div><b>24/7</b><small>Online xizmat</small></div>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=800" alt="Shifokor">
+    <div class="image-note">✚ Professional tibbiy yordam</div>
+  </div>
+
+  <form id="appointmentForm" class="booking-card">
+    <div class="booking-title">
+      <span>▦</span>
+      <div>
+        <h2>Qabulga yozilish</h2>
+        <p>O‘zingizga qulay vaqtni tanlang</p>
+      </div>
+    </div>
+
+    <label for="patientName">F.I.Sh.</label>
+    <input id="patientName" type="text" placeholder="Ism va familiyangiz" required>
+
+    <label for="patientPhone">Telefon raqami</label>
+    <input id="patientPhone" type="tel" placeholder="+998 90 123 45 67" required>
+
+    <label for="doctor">Shifokorni tanlang</label>
+    <select id="doctor" required>
+      <option value="">Shifokorni tanlang</option>
+      <option value="Terapevt">Terapevt</option>
+      <option value="Pediatr">Pediatr</option>
+      <option value="Kardiolog">Kardiolog</option>
+      <option value="Stomatolog">Stomatolog</option>
+    </select>
+
+    <div class="form-row">
+      <div>
+        <label for="appointmentDate">Sana</label>
+        <input id="appointmentDate" type="date" required>
+      </div>
+      <div>
+        <label for="appointmentTime">Vaqt</label>
+        <input id="appointmentTime" type="time" required>
+      </div>
+    </div>
+
+    <label for="complaint">Shikoyat (ixtiyoriy)</label>
+    <textarea id="complaint" placeholder="Qisqacha yozing..."></textarea>
+
+    <button type="submit" class="main-btn submit-btn">Navbatga yozilish →</button>
+    <p id="formMessage" class="form-message" aria-live="polite"></p>
+  </form>
+
+</section>
+
+<section class="dashboard">
+
+  <div class="panel services-panel" id="services">
+    <div class="panel-heading">
+      <div>
+        <span class="eyebrow">✚ BIZNING XIZMATLAR</span>
+        <h2>Siz uchun xizmatlar</h2>
+      </div>
+    </div>
+
+    <div class="service-grid">
+      <article class="service-card">
+        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=400" alt="Terapiya">
+        <h3>Terapiya</h3>
+        <p>Umumiy sog‘liq</p>
+      </article>
+      <article class="service-card">
+        <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=400" alt="Pediatriya">
+        <h3>Pediatriya</h3>
+        <p>Bolalar salomatligi</p>
+      </article>
+      <article class="service-card">
+        <img src="https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?w=400" alt="Kardiologiya">
+        <h3>Kardiologiya</h3>
+        <p>Yurak tekshiruvi</p>
+      </article>
+      <article class="service-card">
+        <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=400" alt="Stomatologiya">
+        <h3>Stomatologiya</h3>
+        <p>Tish parvarishi</p>
+      </article>
+    </div>
+  </div>
+
+  <div class="panel doctors-panel" id="doctors">
+    <div class="panel-heading">
+      <div>
+        <span class="eyebrow">✚ MUTAXASSISLAR</span>
+        <h2>Bizning shifokorlar</h2>
+      </div>
+    </div>
+
+    <div class="doctor-list">
+      <article class="doctor-card">
+        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400" alt="Terapevt">
+        <h3>Terapevt</h3>
+        <p>Umumiy amaliyot</p>
+      </article>
+      <article class="doctor-card">
+        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400" alt="Pediatr">
+        <h3>Pediatr</h3>
+        <p>Bolalar shifokori</p>
+      </article>
+      <article class="doctor-card">
+        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400" alt="Kardiolog">
+        <h3>Kardiolog</h3>
+        <p>Yurak mutaxassisi</p>
+      </article>
+    </div>
+  </div>
+
+  <div class="panel lookup-panel">
+    <div class="panel-heading">
+      <div>
+        <span class="eyebrow">⌕ NAVBAT NAZORATI</span>
+        <h2>Navbatingizni tekshiring</h2>
+      </div>
+    </div>
+
+    <p class="lookup-description">Ro‘yxatdan o‘tgan telefon raqamingizni kiriting.</p>
+
+    <form id="searchForm" class="search-form">
+      <input id="searchPhone" type="tel" placeholder="+998 90 123 45 67" required>
+      <button type="submit" class="main-btn">Tekshirish</button>
+    </form>
+
+    <div id="appointmentResults" class="results" aria-live="polite"></div>
+
+    <div class="lookup-decoration">
+      <span>✓</span>
+      <p>Qulay va tez online navbat tizimi</p>
+    </div>
+  </div>
+
+</section>
+</main>
+
+<footer id="about">
+  <a href="#home" class="logo">
+    <span class="logo-icon">♥</span>
+    <span>Sog‘lom<br>Hayot</span>
+  </a>
+  <p>Sog‘lig‘ingiz — bizning ustuvor vazifamiz.</p>
+  <small>© 2026 Sog‘lom Hayot. Barcha huquqlar himoyalangan.</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
