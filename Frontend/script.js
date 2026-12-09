@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://soglom-hayot-wo4q.onrender.com/api";
 
 const appointmentForm = document.getElementById("appointmentForm");
 const searchForm = document.getElementById("searchForm");
