@@ -26,7 +26,6 @@ async function loadDoctors() {
     if (!response.ok || !result.success) {
       throw new Error("Shifokorlarni yuklab bo‘lmadi");
     }
-
     doctorSelect.innerHTML =
       '<option value="">Shifokorni tanlang</option>';
 
