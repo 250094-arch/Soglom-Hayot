@@ -79,8 +79,18 @@ async function seedDoctors() {
         console.log("Shifokorlarni saqlashda xato:", error);
     }
 }
-seedDoctors();
+async function seedDoctors() {
+    try {
+        const count = await Doctor.countDocuments();
 
+        if (count === 0) {
+            await Doctor.insertMany(doctors);
+            console.log("3 ta shifokor bazaga saqlandi!");
+        }
+    } catch (error) {
+        console.log("Shifokorlarni saqlashda xato:", error);
+    }
+}
 // Shifokorlarni olish
 app.get("/api/doctors", async (req, res) => {
     try {
@@ -98,7 +108,6 @@ app.get("/api/doctors", async (req, res) => {
     }
 });
 
-// Bemor navbatini yaratish
 // Bemor navbatini yaratish
 app.post("/api/appointments", async (req, res) => {
     try {
